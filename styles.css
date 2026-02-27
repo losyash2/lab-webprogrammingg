@@ -1,0 +1,259 @@
+﻿* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    color: #333;
+}
+
+/* Контейнер */
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* Header */
+.header {
+    background: #111827;
+    color: white;
+    padding: 30px 0;
+    text-align: center;
+}
+
+.subtitle {
+    opacity: 0.85;
+}
+
+/* Card */
+.card {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+/* ID селектор */
+#about {
+    border-left: 4px solid #2563eb;
+}
+
+/* Grid */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+.skill {
+    background: #2563eb;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+/* Псевдокласи */
+a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+    a:hover {
+        text-decoration: underline;
+    }
+
+    /* Атрибутний селектор */
+    a[target="_blank"] {
+        font-weight: bold;
+    }
+
+/* Footer */
+.footer {
+    background: #e5e7eb;
+    padding: 16px 20px;
+    text-align: center;
+}
+
+#storageDump {
+    max-width: 900px;
+    margin: 12px auto 0;
+    text-align: left;
+    font-size: 14px;
+    background: white;
+    border: 1px solid #d1d5db;
+    border-radius: 10px;
+    padding: 12px;
+    overflow: auto;
+    color: #111;
+}
+
+    #storageDump ul {
+        margin: 8px 0 0;
+        padding-left: 18px;
+    }
+
+    #storageDump li {
+        margin: 6px 0;
+        word-break: break-word;
+    }
+
+/* Коментарі */
+#commentsList .comment {
+    border: 1px solid #d1d5db;
+    border-radius: 10px;
+    padding: 12px;
+    margin: 10px 0;
+    background: #fff;
+}
+
+    #commentsList .comment h4 {
+        margin: 0 0 6px;
+    }
+
+/* ===== Модалка ===== */
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 9999;
+}
+
+    .modal.show {
+        display: flex;
+    }
+
+.modal-content {
+    background: #fff;
+    width: 100%;
+    max-width: 520px;
+    border-radius: 14px;
+    padding: 18px;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+}
+
+.modal-close {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    border: none;
+    background: transparent;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+.modal-content form {
+    display: grid;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.modal-content label {
+    display: grid;
+    gap: 6px;
+    font-size: 14px;
+    color: #111;
+}
+
+.modal-content input,
+.modal-content textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+.btn {
+    padding: 10px 12px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* ===== Тумблер ===== */
+.theme-switch {
+    margin-top: 12px;
+    display: flex;
+    justify-content: center;
+}
+
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 50px;
+    height: 26px;
+}
+
+    .switch input {
+        opacity: 0;
+        width: 0;
+        height: 0;
+    }
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    inset: 0;
+    background-color: #ccc;
+    border-radius: 34px;
+    transition: .3s;
+}
+
+    .slider:before {
+        content: "";
+        position: absolute;
+        height: 20px;
+        width: 20px;
+        left: 3px;
+        bottom: 3px;
+        background-color: white;
+        border-radius: 50%;
+        transition: .3s;
+    }
+
+input:checked + .slider {
+    background-color: #2563eb;
+}
+
+    input:checked + .slider:before {
+        transform: translateX(24px);
+    }
+
+/* ===== Dark theme ===== */
+body.dark {
+    background-color: #0f172a;
+    color: #f1f5f9;
+}
+
+    body.dark .card {
+        background-color: #1e293b;
+    }
+
+    body.dark .footer {
+        background-color: #0f172a;
+    }
+
+    body.dark a {
+        color: #60a5fa;
+    }
+
+    /* Коментарі в темній темі — лишаємо чорний текст на світлому фоні */
+    body.dark #commentsList .comment {
+        background: #f3f4f6;
+        color: #000;
+    }
+
+        body.dark #commentsList .comment h4,
+        body.dark #commentsList .comment p {
+            color: #000;
+        }
