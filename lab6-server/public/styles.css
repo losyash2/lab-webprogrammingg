@@ -1,0 +1,140 @@
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	font-family: Arial, sans-serif;
+	background: #e9e9e9;
+	color: #111827;
+}
+
+.page {
+	max-width: 980px;
+	margin: 0 auto;
+	padding: 16px;
+}
+.hero {
+	background: linear-gradient(180deg, #0f172a, #0b1328);
+	color: white;
+	text-align: center;
+	border-radius: 18px;
+	padding: 34px 20px;
+	margin-bottom: 22px;
+	box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+	.hero h1 {
+		margin: 0 0 10px;
+		font-size: 42px;
+	}
+
+	.hero p {
+		margin: 0;
+		font-size: 18px;
+		opacity: 0.95;
+	}
+
+.card {
+	background: #f8f8f8;
+	border-radius: 18px;
+	padding: 28px;
+	margin-bottom: 22px;
+	box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+	.card h3 {
+		margin-top: 0;
+		margin-bottom: 18px;
+		font-size: 30px;
+	}
+
+	.card p {
+		font-size: 18px;
+		line-height: 1.6;
+	}
+
+.contact-form {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+	.contact-form label {
+		font-weight: 700;
+		margin-top: 4px;
+		font-size: 18px;
+	}
+
+	.contact-form input,
+	.contact-form textarea {
+		width: 100%;
+		padding: 14px 16px;
+		border: 1px solid #cbd5e1;
+		border-radius: 10px;
+		font-size: 16px;
+		background: #fff;
+		outline: none;
+		transition: 0.2s;
+	}
+
+		.contact-form input:focus,
+		.contact-form textarea:focus {
+			border-color: #2563eb;
+			box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+		}
+
+	.contact-form textarea {
+		resize: vertical;
+		min-height: 140px;
+	}
+
+	.contact-form button {
+		margin-top: 10px;
+		padding: 14px 18px;
+		border: none;
+		border-radius: 10px;
+		background: #2563eb;
+		color: white;
+		font-size: 18px;
+		font-weight: 700;
+		cursor: pointer;
+		transition: 0.2s;
+	}
+
+		.contact-form button:hover {
+			background: #1d4ed8;
+		}
+
+.result {
+	margin-top: 18px;
+	font-size: 18px;
+	font-weight: 700;
+	min-height: 24px;
+}
+
+	.result.success {
+		color: #15803d;
+	}
+
+	.result.error {
+		color: #b91c1c;
+	}
+
+@media (max-width: 768px) {
+	.hero h1 {
+		font-size: 30px;
+	}
+
+	.hero p {
+		font-size: 16px;
+	}
+
+	.card {
+		padding: 20px;
+	}
+
+		.card h3 {
+			font-size: 24px;
+		}
+}
